@@ -6,8 +6,6 @@ Players create or join a room with a key and share one ocean. Every move and sho
 
 Live at sudosilo.github.io/2026-12-17-orange-battleship/
 
-This app is checked every morning by Control Troll.
-
 Latest change. Created Fleet Command, a naval battle game for two to four players where every move and shot is a typed command. Added the lobby, room keys and a command console.
 
 See CHANGELOG.md for the full history.
